@@ -81,6 +81,18 @@ nav {
 #hamburger-menu {
   display: none;
 }
+
+nav .search-form input {
+  position: absolute;
+  top: 50%;
+  right: 6%;
+  width: 150px;
+  padding: 5px 20px;        /* padding kiri-kanan cukup */
+  border-radius: 30px;       /* bikin oval */
+  border: 1px solid #fff;
+  outline: none;
+  box-sizing: border-box; 
+}
 /* nav end */
 
 /* home start */
